@@ -1,6 +1,6 @@
 {
   "name": "currency-colors",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "",
   "type": "module",
   "main": "./dist/index.js",
@@ -19,5 +19,13 @@
   },
   "license": "MIT",
   "dependencies": {
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/irenaydim/currency-colors.git"
+  },
+  "homepage": "https://github.com/irenaydim/currency-colors",
+  "bugs": {
+    "url": "https://github.com/irenaydim/currency-colors/issues"
   }
 }
